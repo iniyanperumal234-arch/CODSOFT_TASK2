@@ -87,4 +87,5 @@ Minimax, with or without Alpha-Beta Pruning.
 
 ## Author
 
-Add your name and internship details here before publishing.
+Iniyan Perumal B
+CODSOFT PROJECT

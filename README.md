@@ -1,27 +1,9 @@
 # Credit Card Fraud Detection
+A beginner ML project using Random Forest to classify transactions as legitimate (0) or fraudulent (1).
 
-## Objective
-To identify fraudulent credit card transactions using machine learning.
-
-## Technologies Used
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Random Forest
-
-## Dataset
-Transaction details containing features and fraud labels.
-
-## Algorithm
-Random Forest Classifier.
-
-## How to Run
-1. Install requirements.
-2. Run python train.py.
-
-## Output
-Predicts whether a transaction is normal or potentially fraudulent.
-
-## Author
-INIYAN PERUMAL B
+## Run
+```bash
+pip install -r requirements.txt
+python train.py
+```
+A small sample CSV is included so the code runs. Replace it with a real, appropriately licensed dataset for meaningful results. This demo is not suitable for real financial decisions.
